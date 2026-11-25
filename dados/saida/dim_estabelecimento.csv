@@ -28,6 +28,7 @@
 2347342;HOSPITAL COLONIA PROFESSOR ALCIDES CODICEIRA;HOSPITAL;REDE_PROPRIA_ESTADUAL;Igarassu;I Região de Saúde - PE;"";Gestão direta;260680;Hospital
 2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;HOSPITAL;REDE_PROPRIA_ESTADUAL;Serra Talhada;XI Região de Saúde - PE;"";Gestão direta;261390;Hospital
 2351633;HOSPITAL MEMORIAL SAO VICENTE;HOSPITAL;REFERENCIA_FORA_DA_REDE;Serra Talhada;XI Região de Saúde - PE;"";Referência fora da rede;261390;Hospital
+2351994;HOSPITAL DE CARUARU JESUS NAZARENO;HOSPITAL;REDE_PROPRIA_ESTADUAL;Caruaru;IV Região de Saúde - PE;Desativado em 2025, substituído pelo Hospital da Mulher do Agreste (4306945). Incluído em 25/11/2026 para manter a produção histórica;Gestão direta;;Hospital
 2352516;HOSPITAL JAYME DA FONTE;HOSPITAL;REFERENCIA_FORA_DA_REDE;Recife;I Região de Saúde - PE;"";Referência fora da rede;261160;Hospital
 2354551;HOSPITAL SAO LUIZ;HOSPITAL;REFERENCIA_FORA_DA_REDE;Surubim;II Região de Saúde - PE;"";Referência fora da rede;261450;Hospital
 2354888;HOSPITAL DE OLHOS SANTA LUZIA;HOSPITAL;REFERENCIA_FORA_DA_REDE;Recife;I Região de Saúde - PE;"";Referência fora da rede;261160;Hospital
@@ -229,7 +230,6 @@
 0823074;ASSOCIACAO TERAPEUTICA RECOVERY PRIME;OUTRO;OUTROS_PE;Caruaru;IV Região de Saúde - PE;"";Outros de PE;260410;Hospital especializado
 0966355;HOSPITAL SANTA EFIGENIA;OUTRO;OUTROS_PE;Caruaru;IV Região de Saúde - PE;"";Outros de PE;260410;Hospital geral
 2345889;INSTITUTO PERNAMBUCANO I P;OUTRO;OUTROS_PE;Caruaru;IV Região de Saúde - PE;"";Outros de PE;260410;Hospital geral
-2351994;HOSPITAL DE CARUARU JESUS NAZARENO;OUTRO;OUTROS_PE;Caruaru;IV Região de Saúde - PE;"";Outros de PE;260410;Hospital geral
 2427397;MANOEL FLORENCIO DIAGNOSTICOS;OUTRO;OUTROS_PE;Caruaru;IV Região de Saúde - PE;"";Outros de PE;260410;Unidade de apoio diagnose e terapia (SADT)
 2428369;CASA DE SAUDE SANTA EFIGENIA LTDA;OUTRO;OUTROS_PE;Caruaru;IV Região de Saúde - PE;"";Outros de PE;260410;Hospital geral
 3043568;R M SANTA EFIGENIA LTDA;OUTRO;OUTROS_PE;Caruaru;IV Região de Saúde - PE;"";Outros de PE;260410;Unidade de apoio diagnose e terapia (SADT)
