@@ -18,7 +18,13 @@
 # Só baixa movimentos novos ou republicados. Cada execução processa no máximo
 # SIA$max_por_execucao movimentos, para caber no tempo do GitHub Actions; a
 # carga histórica se completa em execuções seguidas.
-# Uso: Rscript producao_sia.R [--reprocessar-tudo]
+# Uso: Rscript producao_sia.R [--reprocessar-tudo | --reprocessar-desde=AAAA-MM-DD] [--minutos=N]
+#   --reprocessar-desde: refaz os movimentos processados antes dessa data. Como cada
+#     movimento leva ~15 min, a série inteira não cabe numa execução: repita o disparo
+#     com o mesmo argumento até o log mostrar "0 pendentes"; o que já foi refeito não
+#     é refeito de novo.
+#   --minutos: tempo máximo de processamento nesta execução (padrão 280), para parar
+#     antes do limite do GitHub Actions e publicar o que já foi feito.
 # ------------------------------------------------------------------------------
 
 source("utils.R")
@@ -91,8 +97,16 @@ consolidar <- function(sub, saida) {
   log_msg("%s: %d linhas, %d movimentos", saida, nrow(base), uniqueN(base$PA_MVM))
 }
 
+`%||%` <- function(a, b) if (is.null(a)) b else a
+
 main <- function() {
-  reprocessar <- "--reprocessar-tudo" %in% commandArgs(trailingOnly = TRUE)
+  args <- commandArgs(trailingOnly = TRUE)
+  reprocessar <- "--reprocessar-tudo" %in% args
+  arg_valor <- function(nome) { x <- grep(paste0("^--", nome, "="), args, value = TRUE)
+    if (length(x)) sub(paste0("^--", nome, "="), "", x[1]) else NULL }
+  desde <- arg_valor("reprocessar-desde")
+  limite_min <- as.numeric(arg_valor("minutos") %||% "280")
+  t0 <- Sys.time()
   for (d in c("estabelecimentos", "exames")) dir.create(file.path(SIA$dir, d), recursive = TRUE, showWarnings = FALSE)
   dir.create(dirname(SIA$controle), recursive = TRUE, showWarnings = FALSE)
   cnes_validos <- fread("referencias/estabelecimentos_validados.csv", colClasses = "character",
@@ -103,6 +117,11 @@ main <- function() {
   ctrl <- if (file.exists(SIA$controle)) fread(SIA$controle, colClasses = "character") else
     data.table(mvm = character(), assinatura = character(), processado_em = character())
   pend <- if (reprocessar) movs else movs[!ctrl, on = .(mvm, assinatura)]
+  if (!is.null(desde)) {
+    # Refaz o que foi processado antes da data (ou nunca foi processado)
+    feitos <- ctrl[substr(processado_em, 1, 10) >= desde]$mvm
+    pend <- unique(rbind(pend, movs[!mvm %chin% feitos]))
+  }
   # Mais recentes primeiro: o mês novo entra logo; o histórico vem nas execuções seguintes.
   setorder(pend, -mvm)
   log_msg("%d movimentos no FTP desde %s; %d pendentes; processando até %d",
@@ -111,6 +130,10 @@ main <- function() {
 
   falhas <- character()
   for (m in pend$mvm) {
+    if (as.numeric(difftime(Sys.time(), t0, units = "mins")) > limite_min) {
+      log_msg("Limite de %s minutos atingido; os movimentos restantes ficam para a próxima execução", limite_min)
+      break
+    }
     log_msg("Movimento %s", m)
     ok <- tryCatch({
       partes <- lapply(ftp[mvm == m]$nome, ler_parte, mvm = m, cnes_validos = cnes_validos)
