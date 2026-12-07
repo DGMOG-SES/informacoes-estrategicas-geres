@@ -12,7 +12,7 @@
 0000981;HOSPITAL CORREIA PICANCO;HOSPITAL;REDE_PROPRIA_ESTADUAL;Recife;I Região de Saúde - PE;"";Gestão direta;261160;Hospital
 0001120;HOSPITAL PORTUGUES;HOSPITAL;REFERENCIA_FORA_DA_REDE;Recife;I Região de Saúde - PE;"";Referência fora da rede;261160;Hospital
 0001546;HOSPITAL PSIQUIATRICO ULYSSES PERNAMBUCANO;HOSPITAL;REDE_PROPRIA_ESTADUAL;Recife;I Região de Saúde - PE;"";Gestão direta;261160;Hospital
-0113964;CENTRO MEDICO HOSPITALAR;HOSPITAL;ESTADUAL_ADM_INDIRETA;Recife;I Região de Saúde - PE;"";Administração indireta;261160;Hospital
+0113964;CENTRO MEDICO HOSPITALAR;HOSPITAL;REDE_PROPRIA_ESTADUAL;Recife;I Região de Saúde - PE;Natureza jurídica 1023 no CNES (órgão do executivo estadual): administração direta;Gestão direta;261160;Hospital
 0134252;HOSPITAL NOSSA SENHORA DAS GRACAS;HOSPITAL;REDE_PROPRIA_ESTADUAL;Recife;I Região de Saúde - PE;"";OSS;261160;Hospital
 0147028;SOCIEDADE HOSPITALAR MARIA VITORIA;HOSPITAL;REFERENCIA_FORA_DA_REDE;Recife;I Região de Saúde - PE;"";Referência fora da rede;261160;Hospital
 0151475;UPAE GOIANA;UPAE;REDE_PROPRIA_ESTADUAL;Goiana;XII Região de Saúde - PE;"";OSS;260620;UPAE
@@ -28,7 +28,7 @@
 2347342;HOSPITAL COLONIA PROFESSOR ALCIDES CODICEIRA;HOSPITAL;REDE_PROPRIA_ESTADUAL;Igarassu;I Região de Saúde - PE;"";Gestão direta;260680;Hospital
 2348489;HOSPITAL PROFESSOR AGAMENON MAGALHAES;HOSPITAL;REDE_PROPRIA_ESTADUAL;Serra Talhada;XI Região de Saúde - PE;"";Gestão direta;261390;Hospital
 2351633;HOSPITAL MEMORIAL SAO VICENTE;HOSPITAL;REFERENCIA_FORA_DA_REDE;Serra Talhada;XI Região de Saúde - PE;"";Referência fora da rede;261390;Hospital
-2351994;HOSPITAL DE CARUARU JESUS NAZARENO;HOSPITAL;REDE_PROPRIA_ESTADUAL;Caruaru;IV Região de Saúde - PE;Desativado em 2025, substituído pelo Hospital da Mulher do Agreste (4306945). Incluído em 25/11/2026 para manter a produção histórica;Gestão direta;;Hospital
+2351994;HOSPITAL DE CARUARU JESUS NAZARENO;HOSPITAL;REDE_PROPRIA_ESTADUAL;Caruaru;IV Região de Saúde - PE;Desativado em 2025, substituído pelo Hospital da Mulher do Agreste (4306945). Incluído em 25/11/2026 para manter a produção de 2023-2025;Gestão direta;;Hospital
 2352516;HOSPITAL JAYME DA FONTE;HOSPITAL;REFERENCIA_FORA_DA_REDE;Recife;I Região de Saúde - PE;"";Referência fora da rede;261160;Hospital
 2354551;HOSPITAL SAO LUIZ;HOSPITAL;REFERENCIA_FORA_DA_REDE;Surubim;II Região de Saúde - PE;"";Referência fora da rede;261450;Hospital
 2354888;HOSPITAL DE OLHOS SANTA LUZIA;HOSPITAL;REFERENCIA_FORA_DA_REDE;Recife;I Região de Saúde - PE;"";Referência fora da rede;261160;Hospital
@@ -66,6 +66,7 @@
 2713497;PRONTO SOCORRO SAO FRANCISCO LTDA;HOSPITAL;REFERENCIA_FORA_DA_REDE;Salgueiro;VII Região de Saúde - PE;"";Referência fora da rede;261220;Hospital
 2777460;HOSPITAL SANTO AMARO;HOSPITAL;REFERENCIA_FORA_DA_REDE;Recife;I Região de Saúde - PE;"";Referência fora da rede;261160;Hospital
 2802783;HOSPITAL GETULIO VARGAS;HOSPITAL;REDE_PROPRIA_ESTADUAL;Recife;I Região de Saúde - PE;"";06 grandes;261160;Hospital
+2946424;HOSPITAL DE RETAGUARDA EM NEUROLOGIA HRN;HOSPITAL;REDE_PROPRIA_ESTADUAL;Recife;I Região de Saúde - PE;Desativado em 2023. Incluído em 25/11/2026 para manter a produção histórica, modelo de gestão a confirmar;Gestão direta;;Hospital
 3369293;HOSPITAL MEMORIAL ARCOVERDE LTDA;HOSPITAL;REFERENCIA_FORA_DA_REDE;Arcoverde;VI Região de Saúde - PE;"";Referência fora da rede;260120;Hospital
 3460967;UPAE ESCADA;UPAE;REDE_PROPRIA_ESTADUAL;Escada;III Região de Saúde - PE;"";OSS;260520;UPAE
 3489302;UPAE CARPINA;UPAE;REDE_PROPRIA_ESTADUAL;Carpina;II Região de Saúde - PE;"";OSS;260400;UPAE
@@ -458,7 +459,6 @@
 2752808;HOSPITAL EVANGELICO DE PERNAMBUCO;OUTRO;OUTROS_PE;Recife;I Região de Saúde - PE;"";Outros de PE;261160;Hospital geral
 2819279;HOSPITAL DE BOA VIAGEM;OUTRO;OUTROS_PE;Recife;I Região de Saúde - PE;"";Outros de PE;261160;Hospital geral
 2863618;INOVARE CLINICA;OUTRO;OUTROS_PE;Recife;I Região de Saúde - PE;"";Outros de PE;261160;Clínica/Centro de especialidade
-2946424;HOSPITAL DE RETAGUARDA EM NEUROLOGIA HRN;OUTRO;OUTROS_PE;Recife;I Região de Saúde - PE;"";Outros de PE;261160;Hospital geral
 3008002;HOSPITAL DE AVILA;OUTRO;OUTROS_PE;Recife;I Região de Saúde - PE;"";Outros de PE;261160;Hospital geral
 3021289;CENTRO HOSPITALAR ALBERT SABIN SA;OUTRO;OUTROS_PE;Recife;I Região de Saúde - PE;"";Outros de PE;261160;Hospital geral
 3141020;LUCILO MARANHAO DIAGNOSTICOS;OUTRO;OUTROS_PE;Recife;I Região de Saúde - PE;"";Outros de PE;261160;Unidade de apoio diagnose e terapia (SADT)
