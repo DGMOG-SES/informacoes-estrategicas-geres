@@ -1,5 +1,5 @@
 ﻿CNES;NOME_FANTASIA;TIPO;VINCULO;MUNICIPIO;REGIAO_SAUDE;OBSERVACAO_SES;MODELO_GESTAO
-0113964;CENTRO MEDICO HOSPITALAR;HOSPITAL;ESTADUAL_ADM_INDIRETA;Recife;I Região de Saúde - PE;;Administração indireta
+0113964;CENTRO MEDICO HOSPITALAR;HOSPITAL;REDE_PROPRIA_ESTADUAL;Recife;I Região de Saúde - PE;Natureza jurídica 1023 no CNES (órgão do executivo estadual): administração direta;Gestão direta
 2711613;CENTRO UNIVERSITARIO INTEGRADO DE SAUDE AMAURY DE MEDEIROS;HOSPITAL;ESTADUAL_ADM_INDIRETA;Recife;I Região de Saúde - PE;;Administração indireta
 0000809;FUNDACAO HEMOPE;HOSPITAL;ESTADUAL_ADM_INDIRETA;Recife;I Região de Saúde - PE;;Administração indireta
 2711923;HOSPITAL DOS SERVIDORES DO ESTADO PERNAMBUCO HSE;HOSPITAL;ESTADUAL_ADM_INDIRETA;Recife;I Região de Saúde - PE;;Administração indireta
@@ -115,4 +115,5 @@
 9460144;FUNDACAO ALTINO VENTURA;HOSPITAL;REFERENCIA_FORA_DA_REDE;Serra Talhada;XI Região de Saúde - PE;;Referência fora da rede
 2351633;HOSPITAL MEMORIAL SAO VICENTE;HOSPITAL;REFERENCIA_FORA_DA_REDE;Serra Talhada;XI Região de Saúde - PE;;Referência fora da rede
 3812553;MEMORIAL HOSPITAL DE GOIANA;HOSPITAL;REFERENCIA_FORA_DA_REDE;Goiana;XII Região de Saúde - PE;;Referência fora da rede
-2351994;HOSPITAL DE CARUARU JESUS NAZARENO;HOSPITAL;REDE_PROPRIA_ESTADUAL;Caruaru;IV Região de Saúde - PE;Desativado em 2025, substituído pelo Hospital da Mulher do Agreste (4306945). Incluído em 25/11/2026 para manter a produção histórica;Gestão direta
+2351994;HOSPITAL DE CARUARU JESUS NAZARENO;HOSPITAL;REDE_PROPRIA_ESTADUAL;Caruaru;IV Região de Saúde - PE;Desativado em 2025, substituído pelo Hospital da Mulher do Agreste (4306945). Incluído em 25/11/2026 para manter a produção de 2023-2025;Gestão direta
+2946424;HOSPITAL DE RETAGUARDA EM NEUROLOGIA HRN;HOSPITAL;REDE_PROPRIA_ESTADUAL;Recife;I Região de Saúde - PE;Desativado em 2023. Incluído em 25/11/2026 para manter a produção histórica, modelo de gestão a confirmar;Gestão direta
